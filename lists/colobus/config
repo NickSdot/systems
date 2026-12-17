@@ -442,49 +442,42 @@ group php.pear.comments {
 group php.pear.cvs {
   num => 64
   path => /var/spool/mlmmj/pear-cvs
-  mail => pear-cvs@lists.php.net
   desc => Automated mailings from commits to the PEAR CVS repository
 }
 
 group php.pear.dev {
   num => 65
   path => /var/spool/mlmmj/pear-dev
-  mail => pear-dev@lists.php.net
   desc => Developing the PHP Extension and Application Repository
 }
 
 group php.pear.doc {
   num => 66
   path => /var/spool/mlmmj/pear-doc
-  mail => pear-doc@lists.php.net
   desc => Documenting the PHP Extension and Application Repository
 }
 
 group php.pear.general {
   num => 67
   path => /var/spool/mlmmj/pear-general
-  mail => pear-general@lists.php.net
   desc => Using the PHP Extension and Application Repository
 }
 
 group php.pear.qa {
   num => 68
   path => /var/spool/mlmmj/pear-qa
-  mail => pear-qa@lists.php.net
   desc => Discussing the PEAR Quality Assurance Initiative
 }
 
 group php.pear.webmaster {
   num => 69
   path => /var/spool/mlmmj/pear-webmaster
-  mail => pear-webmaster@lists.php.net
   desc => Developing and maintaining http://pear.php.net/
 }
 
 group php.pear.core {
   num => 70
   path => /var/spool/mlmmj/pear-core
-  mail => pear-core@lists.php.net
   desc => Core developers of the PHP Extension and Application Repository
 }
 
